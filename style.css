@@ -1,0 +1,68 @@
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: normal;
+    border-bottom: 1px solid black;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+.links a{
+    margin: 0 10px;
+    font-size: 15px;
+    letter-spacing: 2px;
+    color: black;
+    text-decoration: none;
+}
+.btn{
+    background-color: orangered;
+    color: white;
+    padding: 10px 30px;
+    border-radius: 50px;
+}
+.btn button{
+    border: none;
+    outline: none;
+    background: none;
+    color: white;
+    cursor: pointer;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.hero{
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    height:100vh;
+    width: 100%;
+}
+.btn-hero{
+    padding: 0 20px;
+    line-height: 30px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.btn-hero h1{
+    font-size: 30px;
+    margin: 10px 0px;
+    letter-spacing: 3px;
+}
+.btn-hero p{
+    font-size: 14px;
+    color: gray;
+    letter-spacing: 2px;
+    line-height: 20px;
+}
+.btn-hero button{
+    border: 1px solid black;
+    outline: none;
+    background: none;
+    color: rgb(0, 0, 0);
+    cursor: pointer;
+    padding: 10px 40px;
+    margin: 30px 0px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
